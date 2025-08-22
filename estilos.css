@@ -1,0 +1,217 @@
+/* Paleta vibrante */
+:root {
+  --deep-purple: #5B2A86;
+  --electric-orange: #FF6700;
+  --lavanda-clara: #EADCF8;
+  --gris-claro: #F5F5F5;
+  --negro-suave: #2E2E2E;
+}
+
+/* Scroll suave */
+html {
+  scroll-behavior: smooth;
+}
+
+/* Reset básico */
+* {
+  margin: 0;
+  padding: 0;
+  box-sizing: border-box;
+}
+
+body {
+  font-family: 'Segoe UI', sans-serif;
+  background-color: var(--lavanda-clara);
+  color: var(--negro-suave);
+}
+
+/* Navegación */
+nav {
+  background-color: var(--deep-purple);
+  padding: 1rem;
+  position: sticky;
+  top: 0;
+  z-index: 1000;
+}
+
+nav ul {
+  display: flex;
+  justify-content: center;
+  list-style: none;
+  gap: 2rem;
+}
+
+nav a {
+  color: var(--gris-claro);
+  text-decoration: none;
+  font-weight: bold;
+  transition: color 0.3s ease;
+}
+
+nav a:hover {
+  color: var(--electric-orange);
+}
+
+/* Encabezado */
+header {
+  background-color: var(--deep-purple);
+  color: var(--gris-claro);
+  text-align: center;
+  padding: 2rem 1rem;
+}
+
+header h1 {
+  font-size: 2.5rem;
+  margin-top: 1rem;
+}
+
+header p {
+  font-size: 1.2rem;
+  margin: 0.5rem 0 1.5rem;
+}
+
+.perfil {
+  width: 120px;
+  height: 120px;
+  border-radius: 50%;
+  object-fit: cover;
+  border: 3px solid var(--electric-orange);
+}
+
+/* Botón */
+button {
+  background-color: var(--electric-orange);
+  color: var(--gris-claro);
+  border: none;
+  padding: 0.8rem 1.5rem;
+  border-radius: 8px;
+  font-weight: bold;
+  cursor: pointer;
+  transition: transform 0.2s ease, background-color 0.3s ease;
+}
+
+button:hover {
+  background-color: #e65c00;
+  transform: scale(1.05);
+}
+
+/* Sección Sobre mí */
+.sobre-mi {
+  padding: 2rem;
+  text-align: center;
+}
+
+/* Proyectos */
+.projects {
+  padding: 2rem;
+  text-align: center;
+}
+
+.project-card {
+  background-color: var(--gris-claro);
+  border: 2px solid var(--deep-purple);
+  border-radius: 12px;
+  width: 300px;
+  margin: 1rem auto;
+  padding: 1.5rem;
+  box-shadow: 0 4px 8px rgba(91, 42, 134, 0.2);
+  transition: transform 0.3s ease;
+}
+
+.project-card:hover {
+  transform: translateY(-5px);
+}
+
+.project-card h3 {
+  color: var(--deep-purple);
+  margin-bottom: 0.5rem;
+}
+
+.project-card p {
+  font-size: 0.95rem;
+  line-height: 1.4;
+}
+
+/* Habilidades */
+.skills {
+  padding: 2rem;
+  text-align: center;
+}
+
+.skills ul {
+  list-style: none;
+  padding: 0;
+  font-size: 1.1rem;
+}
+
+.skills li {
+  margin: 0.5rem 0;
+}
+
+/* Contacto */
+.contacto {
+  background-color: var(--deep-purple);
+  color: var(--gris-claro);
+  padding: 2rem;
+  text-align: center;
+}
+
+.contacto a {
+  color: var(--electric-orange);
+  text-decoration: none;
+  font-weight: bold;
+}
+.objetivos {
+  padding: 40px 20px;
+  background-color: #f9f9f9;
+  text-align: center;
+}
+
+.objetivos h2 {
+  font-size: 2em;
+  margin-bottom: 30px;
+  color: #333;
+}
+
+.objetivos-grid {
+  display: flex;
+  flex-wrap: wrap;
+  justify-content: center;
+  gap: 20px;
+}
+
+.objetivo-card {
+  background-color: #fff;
+  border-radius: 12px;
+  box-shadow: 0 4px 8px rgba(0,0,0,0.1);
+  padding: 20px;
+  width: 280px;
+  transition: transform 0.3s ease;
+}
+
+.objetivo-card:hover {
+  transform: translateY(-5px);
+}
+
+.objetivo-card i {
+  font-size: 2em;
+  color: #6c63ff;
+  margin-bottom: 10px;
+}
+
+.objetivo-card h3 {
+  font-size: 1.2em;
+  color: #444;
+  margin-bottom: 10px;
+}
+
+.objetivo-card p {
+  font-size: 0.95em;
+  color: #666;
+}
+
+.frase-inspiradora {
+  margin-top: 40px;
+  font-style: italic;
+  color: #888;
+}
